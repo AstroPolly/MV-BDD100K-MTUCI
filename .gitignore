@@ -1,0 +1,8 @@
+data/
+*.pt
+runs/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+cache/
+!full/heads.pt

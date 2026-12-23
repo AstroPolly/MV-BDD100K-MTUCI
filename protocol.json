@@ -1,0 +1,12 @@
+{
+ "version":1,"split_order":["train","cal","test"],"pilot_excluded":128,
+ "sizes":[128,64,300],"seeds":[11,23,37,53,71],"epochs":30,"batch":8,
+ "augmentation_probability":0.30,"lr":0.001,"momentum":0.9,"weight_decay":0.0005,
+ "optimizer":"SGD","trainable":"YOLOv8m final cv3 classification rows 0 and 2, 3 scales with bias",
+ "pool_per_class":96,"nms":0.7,"floor":0.001,"match":0.5,"cal_fppi":0.10,
+ "test_primary":"target recall O minus C, center, cosine, A=0.50, I=0.95",
+ "guardrail":"clean mAP50 O minus C, two-class, 101 points",
+ "decision_lower_bounds_pp":[5,-1.5],"bootstrap":10000,"bootstrap_seed":227,
+ "interpretation":"Equal calibration budgets only; report actual held-out FPPI",
+ "design":"fixed computational budget; precision check after estimation, no resizing by test"
+}

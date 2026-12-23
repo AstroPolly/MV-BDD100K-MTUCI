@@ -1,0 +1,17 @@
+{
+  "train": {
+    "screened": 222,
+    "four": 94,
+    "included": 128
+  },
+  "cal": {
+    "screened": 184,
+    "four": 64,
+    "included": 64
+  },
+  "test": {
+    "screened": 797,
+    "four": 300,
+    "included": 300
+  }
+}
